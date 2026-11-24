@@ -1,36 +1,36 @@
 [[PSRIO]]
 arch = "x86_64"
-git-tree-sha1 = "f27aa082d0bbcea1751d2162f19f839aa0a7def2"
+git-tree-sha1 = "f168df33505e287dab9d80eb67baf7d6d63f87cf"
 os = "windows"
 
     [[PSRIO.download]]
-    sha256 = "7c498c9b43fc290bb40366db5f6fd7227b7e7d60b0c9c1d377dd72a92b7aa0bb"
-    url = "https://julia-artifacts.s3.amazonaws.com/psrio-distribution/086e0-c42e6-500f5-7c498/psrio-distribution-windows.tgz"
+    sha256 = "2a2df263cf734deaa9f00624ef323263b898db05764c225f679484e1cf3692c6"
+    url = "https://julia-artifacts.s3.amazonaws.com/psrio-distribution/56ba5-6982e-153b4-2a2df/psrio-distribution-windows.tgz"
 [[PSRIO]]
 arch = "x86_64"
-git-tree-sha1 = "144a29231ae61063b44b55e26db9784280f772e0"
+git-tree-sha1 = "d74695f1fa9f3a6552c5574204724213081f60ad"
 libc = "glibc"
 os = "linux"
 
     [[PSRIO.download]]
-    sha256 = "500f59aa96734d6b7154e1d5543351c0d0b546e12bcdfce88e1323b0af229c95"
-    url = "https://julia-artifacts.s3.amazonaws.com/psrio-distribution/086e0-c42e6-500f5-7c498/psrio-distribution-linux.tgz"
+    sha256 = "153b4601c48f8a72d72e08041292073606021431e2c744ccd64c2f64bb257146"
+    url = "https://julia-artifacts.s3.amazonaws.com/psrio-distribution/56ba5-6982e-153b4-2a2df/psrio-distribution-linux.tgz"
 [[PSRIO]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "144a29231ae61063b44b55e26db9784280f772e0"
+git-tree-sha1 = "d74695f1fa9f3a6552c5574204724213081f60ad"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[PSRIO.download]]
-    sha256 = "500f59aa96734d6b7154e1d5543351c0d0b546e12bcdfce88e1323b0af229c95"
-    url = "https://julia-artifacts.s3.amazonaws.com/psrio-distribution/086e0-c42e6-500f5-7c498/psrio-distribution-linux.tgz"
+    sha256 = "153b4601c48f8a72d72e08041292073606021431e2c744ccd64c2f64bb257146"
+    url = "https://julia-artifacts.s3.amazonaws.com/psrio-distribution/56ba5-6982e-153b4-2a2df/psrio-distribution-linux.tgz"
 [[PSRIO]]
 arch = "i686"
-git-tree-sha1 = "f27aa082d0bbcea1751d2162f19f839aa0a7def2"
+git-tree-sha1 = "f168df33505e287dab9d80eb67baf7d6d63f87cf"
 os = "windows"
 
     [[PSRIO.download]]
-    sha256 = "7c498c9b43fc290bb40366db5f6fd7227b7e7d60b0c9c1d377dd72a92b7aa0bb"
-    url = "https://julia-artifacts.s3.amazonaws.com/psrio-distribution/086e0-c42e6-500f5-7c498/psrio-distribution-windows.tgz"
+    sha256 = "2a2df263cf734deaa9f00624ef323263b898db05764c225f679484e1cf3692c6"
+    url = "https://julia-artifacts.s3.amazonaws.com/psrio-distribution/56ba5-6982e-153b4-2a2df/psrio-distribution-windows.tgz"
